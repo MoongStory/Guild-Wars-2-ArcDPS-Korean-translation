@@ -29,6 +29,7 @@ AI로 번역하여 오역 및 틀린 번역이 많을 수 있습니다.<br>
     - 1388="don't load extensions async";
     - 1389="May significantly increase load time";
   - arcdps_table_lang_ko.ini 파일 [ArcDPS Boon Table Github](https://github.com/knoxfighter/GW2-ArcDPS-Boon-Table)에 업로드 되어 있는 영어 버전 파일에 맞춰서 몇 개 항목 삭제 및 라인 맞춤.
+  - 릴리즈 업로드 시 버전을 [ArcDPS 공식 사이트](https://www.deltaconnected.com/arcdps/translations/)에 파일 업로드 된 일자로 맞춤.
 - 2026-11-08
   - 'polled'를 '폴링'에서 '합산'으로 번역 수정.
 - 2026-11-02
